@@ -1,7 +1,7 @@
 /*
  * This file is part of staq.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *
@@ -56,7 +56,7 @@ class ZSqrt2 {
     int_t b_;
 
   public:
-    explicit ZSqrt2(){};
+    explicit ZSqrt2() {};
 
     explicit ZSqrt2(const int_t& a) : a_(a), b_(0) {}
 

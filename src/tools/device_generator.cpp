@@ -1,7 +1,7 @@
 /*
  * This file is part of staq.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *
@@ -26,7 +26,7 @@
 
 #include <tuple>
 
-#include <third_party/CLI/CLI.hpp>
+#include <CLI/CLI.hpp>
 
 #include "staq/mapping/device.hpp"
 

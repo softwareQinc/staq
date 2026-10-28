@@ -14,4 +14,4 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 find_package(staq REQUIRED)
 
 add_executable(standalone src/main.cpp)
-target_link_libraries(standalone PUBLIC libstaq)
+target_link_libraries(standalone PRIVATE staq_core)

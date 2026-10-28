@@ -1,7 +1,7 @@
 /*
  * This file is part of staq.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *
@@ -37,11 +37,15 @@
 #include <fstream>
 #include <unordered_map>
 
+// NOTE: heavy use of external libs
 #include <caterpillar/synthesis/lhrs.hpp>
 #include <caterpillar/synthesis/strategies/bennett_mapping_strategy.hpp>
 #include <caterpillar/synthesis/strategies/eager_mapping_strategy.hpp>
+
 #include <lorina/lorina.hpp>
+
 #include <mockturtle/mockturtle.hpp>
+
 #include <tweedledum/tweedledum.hpp>
 
 #include "qasmtools/ast/stmt.hpp"

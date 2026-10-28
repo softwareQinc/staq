@@ -1,7 +1,7 @@
 /*
  * This file is part of qasmtools.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *

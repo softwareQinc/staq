@@ -1,4 +1,6 @@
-# Pre-release
+# Changelog
+
+## Upcoming release
 
 - Updated third party library [fmt](https://github.com/fmtlib/fmt) to version
   11.1.2
@@ -6,10 +8,10 @@
 - Implemented `staq_json` tool that displays a quantum circuit AST in JSON
   format
 - Minor updates to **pystaq**
-- **pystaq**'s `grid_synth()` now returns a std::string instead of outputting
+- **pystaq**'s `grid_synth()` now returns `std::string` instead of outputting
   to the standard output
 
-# Version 3.5 - 8 March 2024
+## Version 3.5 - 8 March 2024
 
 - Replaced ["CHANGES"] by ["CHANGES.md"],
   as we now use Markdown format to keep track of changes in new releases
@@ -23,7 +25,7 @@
   (compiling with **staq** installed headers) modes.
 - Integrated the `staq_ionq` OpenQASM2 -> IonQ transpiler into **pystaq**
 
-# Version 3.4 - 1 December 2023
+## Version 3.4 - 1 December 2023
 
 - When configuring **staq** with `cmake -B build -DINSTALL_SOURCES=ON`,
   `cmake --build build --target install` now installs **staq**'s source code in
@@ -34,7 +36,7 @@
   installation) in the ["examples/standalone"] directory
 - Added `staq_ionq` OpenQASM2 -> IonQ transpiler
 
-# Version 3.3 - 6 October 2023
+## Version 3.3 - 6 October 2023
 
 - Implemented the
   [grid synth rotation synthesizer algorithm](https://arxiv.org/abs/1403.2975),
@@ -42,49 +44,49 @@
   is detected. When enabled, the build will include `staq_grid_synth` and
   `staq_qasm_synth`.
 
-# Version 3.2.3 - 14 August 2023
+## Version 3.2.3 - 14 August 2023
 
 - Minor bugfix in **pystaq** ["setup.py"] that prevented `pip install`
   from remote
 - Docker update, see the ["docker"] directory
 
-# Version 3.2.2 - 12 June 2023
+## Version 3.2.2 - 12 June 2023
 
 - This is a maintenance release
 - Compiling errors fixed on SunOS/OpenIndiana
 
-# Version 3.2.1
+## Version 3.2.1
 
 - This is a maintenance release
 - CMake dependent flag name changes:
   `USE_OPENQASM2_SPECS` -> `QASMTOOLS_QASM2_SPECS`
 
-# Version 3.2 - 26 May 2023
+## Version 3.2 - 26 May 2023
 
 - This is a maintenance release
 - Migrated all continuous integration to GitHub actions
 - Minor updates in qasmtools
 
-# Version 3.1 - 13 May 2023
+## Version 3.1 - 13 May 2023
 
 - **staq** is now available on Homebrew (macOS/Linux), and can be installed
   with `brew install staq`
 - Migrated **pystaq** installation method to ["pyproject.toml"]
 - CMake minimum required version bumped to 3.15
 
-# Version 3.0.1 - 2 April 2023
+## Version 3.0.1 - 2 April 2023
 
 - This is a maintenance release with minor changes
 - Updated pybind11 to version 2.10.4
 
-# Version 3.0 - 20 March 2023
+## Version 3.0 - 20 March 2023
 
 - Complete Windows support for **pystaq**
 - Bumped
   [GoogleTest version to 1.12.1](https://github.com/google/googletest/commit/58d77fa8070e8cec2dc1ed015d66b454c8d78850)
 - Implemented a lattice surgery compiler ["include/output/lattice_surgery.hpp"]
 
-# Version 2.1 - 17 January 2022
+## Version 2.1 - 17 January 2022
 
 - Added **pystaq**, a Python wrapper around **staq**. See
   [this](https://github.com/softwareQinc/staq/wiki/pystaq) for more details.
@@ -96,7 +98,7 @@
   `STAQ_VERSION_STR` (string) preprocessor definitions are automatically
   injected in the code
 
-# Version 2.0 - 5 October 2021
+## Version 2.0 - 5 October 2021
 
 - Decoupled the OpenQASM parser from the main codebase. A hard copy of
   [qasmtools](https://github.com/softwareQinc/qasmtools) is now common to both
@@ -119,24 +121,24 @@
 - Added a device generator to easily create these JSON files under
   ["tools/device_generator.cpp"].
 
-# Version 1.4 - 5 December 2020
+## Version 1.4 - 5 December 2020
 
 - Bugfixes
 - Renamed `master` branch to `main`
 
-# Version 1.3 - 11 June 2020
+## Version 1.3 - 11 June 2020
 
 - Bugfix release
 
-# Version 1.2 - 13 May 2020
+## Version 1.2 - 13 May 2020
 
 - Minor incremental improvements/bugfixes
 
-# Version 1.1 - 8 April 2020
+## Version 1.1 - 8 April 2020
 
 - Added complete Windows support (including MSVC) + AppVeyor CI
 - Various minor bugfixes
 
-# Version 1.0 - 10 December 2019
+## Version 1.0 - 10 December 2019
 
 - Initial public release

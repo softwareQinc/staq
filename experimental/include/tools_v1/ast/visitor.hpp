@@ -1,7 +1,7 @@
 /*
  * This file is part of tools_v1.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *
@@ -75,40 +75,40 @@ class Program;
  * tools_v1::ast::Traverse.
  */
 class Visitor {
-public:
-  // Variables
-  virtual void visit(VarAccess &) = 0;
-  // Expressions
-  virtual void visit(BExpr &) = 0;
-  virtual void visit(UExpr &) = 0;
-  virtual void visit(PiExpr &) = 0;
-  virtual void visit(IntExpr &) = 0;
-  virtual void visit(RealExpr &) = 0;
-  virtual void visit(VarExpr &) = 0;
-  // Statements
-  virtual void visit(MeasureStmt &) = 0;
-  virtual void visit(ResetStmt &) = 0;
-  virtual void visit(IfStmt &) = 0;
-  // Gates
-  virtual void visit(UGate &) = 0;
-  virtual void visit(CNOTGate &) = 0;
-  virtual void visit(BarrierGate &) = 0;
-  virtual void visit(DeclaredGate &) = 0;
-  // New Gates
-  virtual void visit(PauliString&) = 0;
-  virtual void visit(PhaseGate&) = 0;
-  virtual void visit(ExpPauli&) = 0;
-  virtual void visit(ControlGate&) = 0;
-  virtual void visit(MultiControlGate&) = 0;
-  // Declarations
-  virtual void visit(GateDecl &) = 0;
-  virtual void visit(OracleDecl &) = 0;
-  virtual void visit(RegisterDecl &) = 0;
-  virtual void visit(AncillaDecl &) = 0;
-  // Program
-  virtual void visit(Program &) = 0;
-  // Destructor
-  virtual ~Visitor() = default;
+  public:
+    // Variables
+    virtual void visit(VarAccess&) = 0;
+    // Expressions
+    virtual void visit(BExpr&) = 0;
+    virtual void visit(UExpr&) = 0;
+    virtual void visit(PiExpr&) = 0;
+    virtual void visit(IntExpr&) = 0;
+    virtual void visit(RealExpr&) = 0;
+    virtual void visit(VarExpr&) = 0;
+    // Statements
+    virtual void visit(MeasureStmt&) = 0;
+    virtual void visit(ResetStmt&) = 0;
+    virtual void visit(IfStmt&) = 0;
+    // Gates
+    virtual void visit(UGate&) = 0;
+    virtual void visit(CNOTGate&) = 0;
+    virtual void visit(BarrierGate&) = 0;
+    virtual void visit(DeclaredGate&) = 0;
+    // New Gates
+    virtual void visit(PauliString&) = 0;
+    virtual void visit(PhaseGate&) = 0;
+    virtual void visit(ExpPauli&) = 0;
+    virtual void visit(ControlGate&) = 0;
+    virtual void visit(MultiControlGate&) = 0;
+    // Declarations
+    virtual void visit(GateDecl&) = 0;
+    virtual void visit(OracleDecl&) = 0;
+    virtual void visit(RegisterDecl&) = 0;
+    virtual void visit(AncillaDecl&) = 0;
+    // Program
+    virtual void visit(Program&) = 0;
+    // Destructor
+    virtual ~Visitor() = default;
 };
 
 } /* namespace ast */

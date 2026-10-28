@@ -1,7 +1,7 @@
 /*
  * This file is part of staq.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *
@@ -24,8 +24,8 @@
  * SOFTWARE.
  */
 
-#ifndef GRID_SYNTH_GRID_OPERATORS_H_
-#define GRID_SYNTH_GRID_OPERATORS_H_
+#ifndef GRID_SYNTH_GRID_OPERATORS_HPP_
+#define GRID_SYNTH_GRID_OPERATORS_HPP_
 
 #define MATOUTPUT_WIDTH 10
 
@@ -301,4 +301,4 @@ inline SpecialGridOperator B(int_t n) {
 } // namespace grid_synth
 } // namespace staq
 
-#endif // GRID_SYNTH_GRID_OPERATORS_H_
+#endif // GRID_SYNTH_GRID_OPERATORS_HPP_

@@ -1,7 +1,7 @@
 /*
  * This file is part of staq.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *
@@ -24,8 +24,8 @@
  * SOFTWARE.
  */
 
-#ifndef GRID_SYNTH_GMP_FUNCTIONS_HPP
-#define GRID_SYNTH_GMP_FUNCTIONS_HPP
+#ifndef GRID_SYNTH_GMP_FUNCTIONS_HPP_
+#define GRID_SYNTH_GMP_FUNCTIONS_HPP_
 
 #include <cmath>
 #include <iostream>
@@ -283,4 +283,4 @@ inline mpf_class sqrt(const mpf_class& x) {
 } // namespace gmpf
 } // namespace staq
 
-#endif // GRID_SYNTH_GMP_FUNCTIONS_HPP
+#endif // GRID_SYNTH_GMP_FUNCTIONS_HPP_

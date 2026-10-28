@@ -1,7 +1,7 @@
 /*
  * This file is part of staq.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *
@@ -37,7 +37,7 @@
 #include <system_error>
 #include <vector>
 
-#include <third_party/CLI/CLI.hpp>
+#include <CLI/CLI.hpp>
 
 #include "qasmtools/parser/parser.hpp"
 
@@ -118,19 +118,32 @@ int run_hubbard_resource_estimator(const HubbardCliOptions& opts) {
 
     tools_v1::tools::circuit observable;
     if (opts.use_real_space) {
-        auto ziEA_inv_real_for_combo = hubbard::build_ziEA_inverse_real(hubbard_config, t, data, anc_mem, E0, z);
+        auto ziEA_inv_real_for_combo = hubbard::build_ziEA_inverse_real(
+            hubbard_config, t, data, anc_mem, E0, z);
         auto iUB_real = hubbard::build_iUB_real(hubbard_config, data, anc_mem);
-        auto I_plus_real = hubbard::build_I_ziEA_inv_iUB(data, std::move(ziEA_inv_real_for_combo), std::move(iUB_real), anc_mem);
-        auto AinvB_inv_real = hubbard::build_AinvB_inverse(std::move(I_plus_real), anc_mem);
-        auto ziEA_inv_real = hubbard::build_ziEA_inverse_real(hubbard_config, t, data, anc_mem, E0, z);
-        observable = hubbard::build_observable(2, 3, std::move(AinvB_inv_real), std::move(ziEA_inv_real), build_ctx);
+        auto I_plus_real = hubbard::build_I_ziEA_inv_iUB(
+            data, std::move(ziEA_inv_real_for_combo), std::move(iUB_real),
+            anc_mem);
+        auto AinvB_inv_real =
+            hubbard::build_AinvB_inverse(std::move(I_plus_real), anc_mem);
+        auto ziEA_inv_real = hubbard::build_ziEA_inverse_real(
+            hubbard_config, t, data, anc_mem, E0, z);
+        observable =
+            hubbard::build_observable(2, 3, std::move(AinvB_inv_real),
+                                      std::move(ziEA_inv_real), build_ctx);
     } else {
-        auto ziEA_inv_for_combo = hubbard::build_ziEA_inverse(hubbard_config, t, data, anc_mem, num_fermions, ell, E0, z);
-        auto iUB = hubbard::build_iUB(hubbard_config, data, anc_mem, num_fermions);
-        auto I_plus = hubbard::build_I_ziEA_inv_iUB(data, std::move(ziEA_inv_for_combo), std::move(iUB), anc_mem);
-        auto AinvB_inv = hubbard::build_AinvB_inverse(std::move(I_plus), anc_mem);
-        auto ziEA_inv = hubbard::build_ziEA_inverse(hubbard_config, t, data, anc_mem, num_fermions, ell, E0, z);
-        observable = hubbard::build_observable(2, 3, std::move(AinvB_inv), std::move(ziEA_inv), build_ctx);
+        auto ziEA_inv_for_combo = hubbard::build_ziEA_inverse(
+            hubbard_config, t, data, anc_mem, num_fermions, ell, E0, z);
+        auto iUB =
+            hubbard::build_iUB(hubbard_config, data, anc_mem, num_fermions);
+        auto I_plus = hubbard::build_I_ziEA_inv_iUB(
+            data, std::move(ziEA_inv_for_combo), std::move(iUB), anc_mem);
+        auto AinvB_inv =
+            hubbard::build_AinvB_inverse(std::move(I_plus), anc_mem);
+        auto ziEA_inv = hubbard::build_ziEA_inverse(
+            hubbard_config, t, data, anc_mem, num_fermions, ell, E0, z);
+        observable = hubbard::build_observable(2, 3, std::move(AinvB_inv),
+                                               std::move(ziEA_inv), build_ctx);
     }
 
     hubbard::materialize_registers(*prog, anc_mem, "q", num_fermions);
@@ -152,7 +165,8 @@ int run_hubbard_resource_estimator(const HubbardCliOptions& opts) {
     auto qasm_path = (out_dir / opts.qasm_name).string();
     auto qasm_artifacts = hubbard::qasmify_program(*prog);
     if (qasm_artifacts.program) {
-        auto resources = hubbard::estimate_resources(*qasm_artifacts.program, opts.precision);
+        auto resources = hubbard::estimate_resources(*qasm_artifacts.program,
+                                                     opts.precision);
         for (const auto& [name, value] : resources) {
             std::cout << name << " :: " << value << std::endl;
         }

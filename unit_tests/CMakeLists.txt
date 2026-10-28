@@ -53,7 +53,7 @@ foreach(file ${TEST_FILES})
   target_sources(${TARGET_NAME} PUBLIC ${file})
 endforeach()
 
-target_link_libraries(${TARGET_NAME} PUBLIC gmock libstaq)
+target_link_libraries(${TARGET_NAME} PUBLIC gmock staq_core nlohmann_json)
 
 if(${BUILD_GRID_SYNTH})
   if(MSVC)

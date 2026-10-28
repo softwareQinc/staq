@@ -25,23 +25,26 @@ foreach(file ${FILENAMES})
 
   add_executable("staq_${basename}" ${target_sources})
 
-  if(${BUILD_GRID_SYNTH})
-    if(MSVC)
-      target_link_libraries(staq_${basename} PUBLIC PkgConfig::gmp
-                                                    PkgConfig::gmpxx)
-    else()
-      target_link_libraries(staq_${basename} PUBLIC gmp gmpxx)
-    endif()
-  endif()
-
   if("${basename}" STREQUAL "resource_estimator")
     target_include_directories(staq_${basename}
                                PRIVATE ${CMAKE_SOURCE_DIR}/experimental/include)
-    set_property(TARGET staq_${basename} PROPERTY CXX_STANDARD 20)
-    set_property(TARGET staq_${basename} PROPERTY CXX_STANDARD_REQUIRED ON)
   endif()
 
-  target_link_libraries(staq_${basename} PUBLIC libstaq)
+  if("${basename}" STREQUAL "oracle_synthesizer")
+    target_link_libraries(staq_${basename} PRIVATE epfl)
+  endif()
+
+  if(${BUILD_GRID_SYNTH})
+    if(MSVC)
+      target_link_libraries(staq_${basename} PRIVATE PkgConfig::gmp
+                                                     PkgConfig::gmpxx)
+    else()
+      target_link_libraries(staq_${basename} PRIVATE gmp gmpxx)
+    endif()
+  endif()
+
+  target_link_libraries(staq_${basename} PRIVATE staq::core CLI11::CLI11
+                                                 nlohmann_json::nlohmann_json)
   add_dependencies(tools staq_${basename})
   install(TARGETS staq_${basename} DESTINATION ${CMAKE_INSTALL_BINDIR})
 endforeach()

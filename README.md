@@ -10,7 +10,7 @@
 
 **staq** is a modern C++ library for the synthesis, transformation,
 optimization and compilation of quantum circuits.
-**staq** is written in standard C++17 and has very low external dependencies.
+**staq** is written in standard C++20 and has very low external dependencies.
 It is usable either through the provided binary tools, or as a header-only
 library that can be included to provide direct support for
 parsing & manipulating circuits written in the
@@ -29,7 +29,7 @@ languages and libraries to closely follow the OpenQASM 2.0 source.
 Check out the [Wiki](https://github.com/softwareQinc/staq/wiki) for more
 information about the library and included tools.
 
-Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
 
 ---
 

@@ -1,7 +1,7 @@
 /*
  * This file is part of tools_v1.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *
@@ -70,7 +70,6 @@ class VarAccess final : public ASTNode {
     VarAccess(parser::Position pos, symbol var,
               std::optional<int> offset = std::nullopt)
         : ASTNode(pos), var_(var), offset_(offset) {}
-
 
     /**
      * \brief Copy constructor

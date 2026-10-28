@@ -1,7 +1,7 @@
 /*
  * This file is part of staq.
  *
- * Copyright (c) 2019 - 2025 softwareQ Inc. All rights reserved.
+ * Copyright (c) 2019 - 2026 softwareQ Inc. All rights reserved.
  *
  * MIT License
  *
@@ -38,6 +38,7 @@
 #include <set>
 #include <typeinfo>
 
+// NOTE:
 #include <nlohmann/json.hpp>
 
 #include "qasmtools/ast/ast.hpp"

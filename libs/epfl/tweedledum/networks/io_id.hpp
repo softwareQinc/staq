@@ -18,6 +18,9 @@ namespace tweedledum {
 class io_id {
   public:
 #pragma region Types and constructors
+    // Added by Vlad on Apr. 29, 2026,  C++20 compatibility
+    io_id() = default;
+    // END added by Vlad on Apr. 29, 2026,  C++20 compatibility
     constexpr io_id(uint32_t index, bool is_qubit)
         : data_((index << 2) | (is_qubit ? 1 : 0)) {}
 
